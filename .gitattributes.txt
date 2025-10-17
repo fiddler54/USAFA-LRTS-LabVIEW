@@ -1,0 +1,2 @@
+# Tells Git to treat the LabVIEW project file as a binary file, preventing corrupting merges
+*.lvproj -text

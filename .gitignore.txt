@@ -1,0 +1,12 @@
+# LabVIEW-specific user files
+*.aliases
+*.lvlps
+.cache/
+
+# Compiled object cache and libraries
+*.lvlibp
+*.llb
+
+# Build artifacts
+*.exe
+*.dll
